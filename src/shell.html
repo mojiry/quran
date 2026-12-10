@@ -1,0 +1,76 @@
+<div id="loading">…</div>
+<header id="bar">
+  <button class="ib" id="menuBtn" data-i18n-title="menu"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  <div id="where"></div>
+  <div class="pg-nav">
+    <button class="ib" id="prevBtn" data-i18n-title="prevPage"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+    <input id="pgIn" inputmode="numeric" data-i18n-title="pageNumber">
+    <button class="ib" id="nextBtn" data-i18n-title="nextPage"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+  </div>
+  <div id="tools">
+  <button class="ib" id="searchBtn" data-i18n-title="search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="lb" data-i18n="search"></span></button>
+  <button class="ib" id="tagsBtn" data-i18n-title="tags"><svg viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.3"/></svg><span class="lb" data-i18n="tags"></span></button>
+  <button class="ib" id="viewBtn" data-i18n-title="onePageTwoPage"><svg viewBox="0 0 24 24"><path d="M12 6c-2-1.5-5-2-8-1.5v13c3-.5 6 0 8 1.5 2-1.5 5-2 8-1.5v-13c-3-.5-6 0-8 1.5zM12 6v13"/></svg><span class="lb" data-i18n="pages"></span></button>
+  <button class="ib" id="playBtn" data-i18n-title="listen"><svg viewBox="0 0 24 24"><path d="M3 14v-2a9 9 0 0 1 18 0v2"/><path d="M21 15a2 2 0 0 1-2 2h-1v-6h1a2 2 0 0 1 2 2zM3 15a2 2 0 0 0 2 2h1v-6H5a2 2 0 0 0-2 2z"/></svg><span class="lb" data-i18n="listenShort"></span></button>
+  <button class="ib" id="themeBtn" data-i18n-title="nightDay"><svg viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg><span class="lb" data-i18n="nightShort"></span></button>
+  <button class="ib" id="setBtn" data-i18n-title="settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.650 1.650 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.830l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span class="lb" data-i18n="settings"></span></button>
+  <button class="btn pri" id="contBtn" data-i18n-title="continueTitle"><svg viewBox="0 0 24 24" width="17" height="17" style="stroke:currentColor;fill:none;stroke-width:2"><path d="M6 3h12v18l-6-4-6 4z"/></svg><span data-i18n="continue"></span></button>
+  </div>
+</header>
+
+<main id="stage">
+  <div id="bookBox"><div id="book"></div></div>
+</main>
+<button class="side-nav" id="navNext" data-i18n-title="nextPage"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+<button class="side-nav" id="navPrev" data-i18n-title="prevPage"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+
+<div id="player" hidden>
+  <button class="ib" id="plPlay" data-i18n-title="playPause"><svg viewBox="0 0 24 24"><path d="M7 5l12 7-12 7z"/></svg></button>
+  <button class="ib" id="plStop" data-i18n-title="stop"><svg viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/></svg></button>
+  <button class="ib" id="plRep" data-i18n-title="repeatAyah"><svg viewBox="0 0 24 24"><path d="M17 2l3 3-3 3"/><path d="M4 11V9a4 4 0 0 1 4-4h12"/><path d="M7 22l-3-3 3-3"/><path d="M20 13v2a4 4 0 0 1-4 4H4"/></svg></button>
+  <div class="pl-info"><div id="plWhat"></div><div id="plWho"></div></div>
+  <button class="ib" id="plDl" data-i18n-title="downloadSurah"><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg></button>
+  <button class="ib" id="plClose" data-i18n-title="close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</div>
+
+<div id="scrim"></div>
+<aside id="drawer">
+  <div class="dr-head"><b style="flex:1;font-size:16px" data-i18n="appName"></b><button class="ib" id="closeDr"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="tabs">
+    <button class="tab on" data-t="sur" data-i18n="surahs"></button>
+    <button class="tab" data-t="juz" data-i18n="juzs"></button>
+    <button class="tab" data-t="tags" data-i18n="tags"></button>
+    <button class="tab" data-t="search" data-i18n="search"></button>
+    <button class="tab" data-t="about" data-i18n="about"></button>
+  </div>
+  <div class="pane on" id="p-sur">
+    <div class="goto">
+      <div><label data-i18n="surah"></label><select id="gSur"></select></div>
+      <div><label data-i18n="ayah"></label><input id="gAya" inputmode="numeric" value="1"></div>
+      <button class="btn pri" id="gGo" data-i18n="go"></button>
+    </div>
+    <input class="filter" id="surFilter" data-i18n-ph="filterSurah">
+    <div id="surList"></div>
+  </div>
+  <div class="pane" id="p-juz"><div id="juzList"></div></div>
+  <div class="pane" id="p-tags"><div id="tagList"></div></div>
+  <div class="pane" id="p-about"><div id="aboutBox"></div></div>
+  <div class="pane" id="p-search">
+    <input id="sIn" data-i18n-ph="searchPh" autocomplete="off">
+    <div class="hint" data-i18n="searchHint"></div>
+    <div id="sOut"></div>
+  </div>
+</aside>
+
+<div id="pop"></div>
+<div id="setp">
+  <div class="grp"><div class="lbl" data-i18n="language"></div><div class="seg" data-k="lang"><button data-v="fa">فارسی</button><button data-v="en">English</button></div></div>
+  <div class="grp"><div class="lbl" data-i18n="theme"></div><div class="seg" data-k="theme"><button data-v="light" data-i18n="day"></button><button data-v="dark" data-i18n="night"></button><button data-v="auto" data-i18n="auto"></button></div></div>
+  <div class="grp"><div class="lbl" data-i18n="translation"></div><select class="sel" id="trSel"></select></div>
+  <div class="grp"><div class="lbl" data-i18n="reciter"></div><select class="sel" id="recSel"></select></div>
+  <div class="grp"><div class="lbl" data-i18n="layout"></div><div class="seg" data-k="mode"><button data-v="mushaf" data-i18n="mushafPage"></button><button data-v="flow" data-i18n="fitScreen"></button></div></div>
+  <div class="grp" id="fzGrp"><div class="lbl" data-i18n="textSize"></div><div class="seg"><button data-fz="-2" data-i18n="smaller"></button><button data-fz="0" id="fzVal" disabled></button><button data-fz="2" data-i18n="bigger"></button></div></div>
+  <div class="grp" id="viewGrp"><div class="lbl" data-i18n="pages"></div><div class="seg" data-k="view"><button data-v="one" data-i18n="onePage"></button><button data-v="two" data-i18n="twoPages"></button><button data-v="auto" data-i18n="auto"></button></div></div>
+</div>
+<div id="toast"></div>
+<input type="file" id="impFile" accept="application/json" hidden>

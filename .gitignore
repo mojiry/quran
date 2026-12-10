@@ -1,0 +1,13 @@
+# build output
+dist/
+upload/
+Quran-StandAlone.html
+build/
+node_modules/
+# editor / OS
+.vscode/
+.idea/
+*.local.*
+.env
+Thumbs.db
+.DS_Store

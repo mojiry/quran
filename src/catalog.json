@@ -1,0 +1,45 @@
+{
+  "_help": "To add a translation: build its JSON (tools/build-translations.js) and add an entry to 'translations'. To add a reciter: put audio in web/audio/<id>/001.mp3..114.mp3, its timings in data/audio/<id>.json (tools/build-timings.js), and add an entry to 'reciters'. The settings menu lists whatever is here.",
+  "translations": [
+    {
+      "id": "fa.fooladvand", "lang": "fa", "dir": "rtl",
+      "name": { "fa": "فارسی — محمدمهدی فولادوند", "en": "Persian — Mohammad Mahdi Fooladvand" },
+      "short": { "fa": "فولادوند", "en": "Fooladvand" },
+      "file": "data/translations/fa.fooladvand.json",
+      "source": "Tanzil.net (fa.fooladvand)"
+    },
+    {
+      "id": "en.qarai", "lang": "en", "dir": "ltr",
+      "name": { "fa": "انگلیسی — علی‌قلی قرائی", "en": "English — Ali Quli Qarai" },
+      "short": { "fa": "قرائی", "en": "Qarai" },
+      "file": "data/translations/en.qarai.json",
+      "source": "Tanzil.net (en.qarai, updated 2022)"
+    },
+    {
+      "id": "ms.basmeih", "lang": "ms", "dir": "ltr",
+      "name": { "fa": "مالایی — عبدالله محمد بسمیه", "en": "Malay — Abdullah Muhammad Basmeih" },
+      "short": { "fa": "بسمیه", "en": "Basmeih" },
+      "file": "data/translations/ms.basmeih.json",
+      "source": "Tanzil.net (ms.basmeih), 2 typos corrected from quran.com"
+    }
+  ],
+  "reciters": [
+    {
+      "id": "minshawi-murattal",
+      "name": { "fa": "محمد صدیق منشاوی (ترتیل)", "en": "Mohamed Siddiq al-Minshawi (Murattal)" },
+      "timings": "data/audio/minshawi-murattal.json",
+      "audio": "audio/minshawi-murattal/{sss}.mp3",
+      "remote": "https://download.quranicaudio.com/qdc/siddiq_minshawi/murattal/{s}.mp3",
+      "source": "quran.com / QuranicAudio (audio and word timings)"
+    },
+    {
+      "id": "parhizgar",
+      "name": { "fa": "شهریار پرهیزگار (ترتیل)", "en": "Shahriar Parhizgar (Murattal)" },
+      "timings": "data/audio/parhizgar.json",
+      "audio": "audio/parhizgar/{sss}.mp3",
+      "remoteAyah": "https://everyayah.com/data/Parhizgar_48kbps/{sss}{aaa}.mp3",
+      "basmalaInAyah1": true,
+      "source": "EveryAyah.com (one file per ayah, joined per surah; ayah-level highlighting)"
+    }
+  ]
+}

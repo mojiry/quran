@@ -1,0 +1,28 @@
+# Uploaded as .htaccess (Apache / LiteSpeed hosts)
+DirectoryIndex index.php index.html
+
+<IfModule mod_mime.c>
+  AddType application/manifest+json .webmanifest
+  AddType font/woff2 .woff2
+  AddType audio/mpeg .mp3
+</IfModule>
+
+# Compress text files (the Quran data shrinks ~4x)
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript application/json application/manifest+json
+</IfModule>
+
+<IfModule mod_headers.c>
+  # The service worker and page must always be checked for updates
+  <FilesMatch "(sw\.js|index\.php|manifest\.webmanifest|quran\.json|catalog\.json)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+  <FilesMatch "\.(woff2|png|mp3)$">
+    Header set Cache-Control "public, max-age=31536000"
+  </FilesMatch>
+  <FilesMatch "\.(js|css|json)$">
+    Header set Cache-Control "public, max-age=86400"
+  </FilesMatch>
+</IfModule>
+
+Options -Indexes
