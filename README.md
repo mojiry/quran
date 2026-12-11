@@ -1,3 +1,5 @@
+<p align="center"><img src="src/icons/icon-512.png" alt="مصحف" width="140"></p>
+
 <div dir="rtl">
 
 # مصحف شریف — قرآن با خط عثمان طه
@@ -52,12 +54,50 @@ node tools/build-app.js --pages=dist --data=data
 
 ---
 
-## The Holy Quran — Uthman Taha Mushaf (English summary)
+# The Holy Quran — Uthman Taha Mushaf
 
-An installable, offline-capable web app (PWA) for reading the Quran with the exact 604-page Madinah Mushaf layout in the Uthman Taha script. Features: page-flip book view or fit-to-screen view, bookmarks and colored tags, diacritics-insensitive search, Persian / English / Malay translations, recitations by al-Minshawi (word-by-word highlighting) and Parhizgar, offline saving of recitations, dark mode, Persian and English interface.
+An installable web app (PWA) for reading the Holy Quran, with the exact page layout of the Madinah Mushaf (Uthman Taha script), translations and recitations. After it is opened once, it also works without internet.
 
 **Online:** https://mojiry.github.io/quran/
 
-**Build:** `node tools/build-app.js --pages=dist --data=data` (Node.js 18+, no dependencies). Pushing to `main` deploys via GitHub Actions.
+## Features
+- Complete text and the 604-page layout of the Madinah Mushaf in the Uthman Taha font
+- Book view with page flipping, or a view that fits the phone screen
+- Go to any page, surah or juz; a "read up to here" bookmark
+- Tag ayahs and pages (like the page flags on a paper mushaf)
+- Search that ignores diacritics, with automatic handling of the Persian letters «ک/ی» and a list of similar matches; search in translations
+- Persian (Fooladvand), English (Qarai) and Malay (Basmeih) translations, beside the text or under each ayah
+- Recitation by al-Minshawi (Murattal) with word-by-word highlighting, and by Parhizgar with ayah-by-ayah highlighting; repeat ayah, continue to the next surah automatically
+- Save the audio of any surah to listen without internet
+- Marks for the obligatory prostrations (sajda)
+- Night mode, Persian and English interface, backup of bookmarks and tags
 
-**Sources:** Quran text and font — King Fahd Glorious Quran Printing Complex (KFGQPC); translations — Tanzil.net (non-commercial use); recitations and timings — quran.com / QuranicAudio, EveryAyah.com (streamed, not included); UI fonts — Vazirmatn, Lalezar (OFL 1.1).
+## Install on a phone
+- **Android (Chrome):** open the online version and choose "Install app" or "Add to Home screen" from the ⋮ menu.
+- **iPhone (Safari):** open the online version, tap the Share button and choose "Add to Home Screen".
+
+## Build from source
+Requires Node.js (version 18 or later); no other packages are needed.
+
+```
+node tools/build-app.js --pages=dist --data=data
+```
+
+The output is written to the `dist/` folder; serve it with any simple web server (for example `npx serve dist`). On every push to the `main` branch, GitHub Actions builds and publishes the site automatically.
+
+| Folder | Contents |
+|---|---|
+| `src/` | App code, fonts, icons and `catalog.json` (list of translations and reciters) |
+| `data/` | Quran text and page layout, translations, recitation timings |
+| `tools/build-app.js` | Builds the site |
+
+The recitation audio is not in this repository; it is streamed directly from QuranicAudio and EveryAyah.
+
+## Sources and licenses
+- **Quran text and Uthman Taha font:** King Fahd Glorious Quran Printing Complex (KFGQPC Uthmanic Hafs, version 18); page layout based on KFGQPC and quran.com data
+- **Translations:** [Tanzil.net](https://tanzil.net) — Fooladvand (fa.fooladvand), Qarai (en.qarai), Basmeih (ms.basmeih; two typos at 28:86 and 92:11 corrected from the quran.com version). Under Tanzil's terms, the translations are for non-commercial use only.
+- **Al-Minshawi recitation and word-by-word timings:** [quran.com](https://quran.com) / [QuranicAudio](https://quranicaudio.com)
+- **Parhizgar recitation:** [EveryAyah.com](https://everyayah.com)
+- **Interface fonts:** [Vazirmatn](https://github.com/rastikerdar/vazirmatn) and [Lalezar](https://github.com/BornaIz/Lalezar) — SIL Open Font License 1.1
+
+The license of the app code is in [LICENSE](LICENSE); it does not cover the Quran text, translations, fonts or recitations, each of which follows the terms of its own source.
